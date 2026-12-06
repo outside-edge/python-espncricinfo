@@ -1,6 +1,14 @@
 # Changelog
 
-## [Unreleased]
+## [1.2.0] - 2026-12-06
+
+### Changed
+
+- Requires Python 3.13 or later; 1.1.0 supported 3.12. Python 3.12 users
+  should stay on 1.1.0.
+- Declares minimum versions for its dependencies: requests 2.32.2,
+  beautifulsoup4 4.12.3, dateparser 1.2.1 and lxml 5.3.0. CI now installs
+  exactly these minimums and runs the tests against them.
 
 ### Fixed
 
