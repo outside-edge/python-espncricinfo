@@ -7,12 +7,12 @@ name = "python-espncricinfo"
 version = "1.1.0"
 description = "Python client for ESPNcricinfo match, series, season, team and player data"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 license = "MIT"
 license-files = ["LICENSE.txt"]
 authors = [
     {name = "Derek Willis", email = "dwillis@gmail.com"},
-    {name = "Gaurav Sood", email = "gsood07@gmail.com"},
+    {name = "Gaurav Sood"},
 ]
 keywords = ["espncricinfo", "cricket", "t20", "odi", "test cricket", "scorecard", "sports data"]
 classifiers = [
@@ -22,13 +22,12 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-dependencies = ["requests", "beautifulsoup4", "dateparser", "lxml", "playwright>=1.48.0"]
+dependencies = ["requests>=2.32.2", "beautifulsoup4>=4.12.3", "dateparser>=1.2.1", "lxml>=5.3.0", "playwright>=1.48.0"]
 
 [project.urls]
 Homepage = "https://github.com/outside-edge/python-espncricinfo"
@@ -44,7 +43,7 @@ test = ["pytest>=8", "pytest-cov>=6"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py313"
 
 [tool.ruff.lint]
 external = ["DOC"]
