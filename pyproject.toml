@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "python-espncricinfo"
 version = "1.2.0"
-description = "Python client for ESPNcricinfo match, series, season, team and player data"
+description = "Python client for ESPNcricinfo cricket data: matches, series, seasons, teams and players"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"
