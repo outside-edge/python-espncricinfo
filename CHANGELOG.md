@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.2.1] - 2026-12-19
+
+### Changed
+
+- The PyPI summary lists the data the client covers: matches, series,
+  seasons, teams and players.
+
+No code changed; every call returns what it did in 1.2.0.
+
 ## [1.2.0] - 2026-12-06
 
 ### Changed
