@@ -184,8 +184,16 @@ def _normalize(next_data, match_id, series_id):
         else ""
     )
     toss_choice = match.get("tossWinnerChoice")
-    toss_decision = "1" if toss_choice == 1 else "2"
-    toss_decision_name = "bat" if toss_choice == 1 else "bowl"
+    # A winner can be known before the captain announces a choice.
+    toss_decision = toss_decision_name = ""
+    if (
+        toss_winner_team_id
+        and isinstance(toss_choice, int)
+        and not isinstance(toss_choice, bool)
+    ):
+        toss_decision, toss_decision_name = {1: ("1", "bat"), 2: ("2", "bowl")}.get(
+            toss_choice, ("", "")
+        )
 
     # ---- winner ----
     winner_internal = match.get("winnerTeamId")
@@ -469,7 +477,7 @@ class Match:
     match_winner: str | None
     #: Team id of the toss winner, or None.
     toss_winner: str | None
-    #: ``'bat'`` or ``'bowl'``, or None before the toss.
+    #: ``'bat'`` or ``'bowl'``, or None if unknown.
     toss_decision_name: str | None
     #: Core API event URL.
     event_url: str

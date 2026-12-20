@@ -614,3 +614,13 @@ def test_live_2023_test_ids_load_as_2023_tests():
     first = Match(ids[0])
     assert first.match_class == "Test"
     assert first.date.startswith("2023")
+
+
+@pytest.mark.parametrize(
+    ("choice", "expected"),
+    [(1, "bat"), (2, "bowl"), (None, None), (0, None), (99, None), (True, None)],
+)
+def test_toss_choice_requires_known_code(choice, expected):
+    match = _match_from(_next_data_with(tossWinnerChoice=choice))
+    assert match.toss_winner in {match.team_1_id, match.team_2_id}
+    assert match.toss_decision_name == expected

@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- A known toss winner with an absent or unrecognized choice now has
+  `toss_decision_name = None`. Previously these matches showed `bowl`.
+
 ## [1.2.1] - 2026-12-19
 
 ### Changed
