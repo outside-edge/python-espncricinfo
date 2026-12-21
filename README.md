@@ -1,4 +1,4 @@
-# python-espncricinfo
+# python-espncricinfo: ESPNcricinfo match, series and player data in Python
 
 [![PyPI](https://img.shields.io/pypi/v/python-espncricinfo)](https://pypi.org/project/python-espncricinfo/)
 [![Downloads](https://static.pepy.tech/badge/python-espncricinfo)](https://pepy.tech/projects/python-espncricinfo)
