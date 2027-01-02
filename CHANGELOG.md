@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.3.0] - 2027-01-02
+
+- Require Python 3.14 or later. Python 3.13 users can stay on 1.2.1.
+- Require lxml 6.0.1 and Playwright 1.50.0 or later.
+
 ### Fixed
 
 - A known toss winner with an absent or unrecognized choice now has
@@ -136,8 +141,8 @@ cannot install.
 
 ### 2018-08-09
 
-* Added methods for retrieving matches in a series. ([Issue 19](https://github.com/dwillis/python-espncricinfo/issues/19))
+* Added methods for retrieving matches in a series. ([Issue 19](https://github.com/outside-edge/python-espncricinfo/issues/19))
 
 ### 2018-08-05
 
-* Converted batting and bowling averages into a single dictionary. ([Issue 25](https://github.com/dwillis/python-espncricinfo/issues/25))
+* Converted batting and bowling averages into a single dictionary. ([Issue 25](https://github.com/outside-edge/python-espncricinfo/issues/25))
