@@ -49,3 +49,11 @@ class TestSummary(unittest.TestCase):
             series_id, match_id = s.matches[0]
             assert series_id == 1478874
             assert match_id == 1478914
+
+
+def test_summary_annotations_are_resolvable():
+    from datetime import date
+    from typing import get_type_hints
+
+    assert get_type_hints(Summary)["matches"] == list[MatchRef]
+    assert get_type_hints(Summary.__init__)["date"] == date | str | None

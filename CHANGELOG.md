@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.3.0] - 2027-01-02
+
+- Require Python 3.14 or later. Python 3.13 users can stay on 1.2.1.
+- Require lxml 6.0.1 and Playwright 1.50.0 or later.
+
 ### Fixed
 
 - A known toss winner with an absent or unrecognized choice now has

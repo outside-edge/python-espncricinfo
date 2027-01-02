@@ -1,13 +1,9 @@
 """Recent-match listing."""
 
-from typing import TYPE_CHECKING
+from datetime import date  # noqa: TC003 - runtime annotation lookup
 
 from espncricinfo.match import Match
-
-if TYPE_CHECKING:
-    from datetime import date
-
-    from espncricinfo.match_ref import MatchRef
+from espncricinfo.match_ref import MatchRef  # noqa: TC001 - runtime annotation lookup
 
 
 class Summary:
