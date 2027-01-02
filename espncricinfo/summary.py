@@ -1,9 +1,13 @@
 """Recent-match listing."""
 
-from datetime import date
+from typing import TYPE_CHECKING
 
 from espncricinfo.match import Match
-from espncricinfo.match_ref import MatchRef
+
+if TYPE_CHECKING:
+    from datetime import date
+
+    from espncricinfo.match_ref import MatchRef
 
 
 class Summary:

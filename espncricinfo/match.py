@@ -105,7 +105,7 @@ def _run_rate(inn: dict[str, Any]) -> float:
             overs = float(inn.get("overs") or 0)
             balls = int(overs) * per_over + round(overs % 1 * 10)
         return round(runs * per_over / balls, 2) if balls > 0 else 0.0
-    except (TypeError, ValueError, ZeroDivisionError):
+    except TypeError, ValueError, ZeroDivisionError:
         return 0.0
 
 
@@ -115,7 +115,7 @@ def _as_float(record: dict[str, Any] | None, key: str) -> float | None:
         return None
     try:
         return float(record[key])
-    except (KeyError, TypeError, ValueError):
+    except KeyError, TypeError, ValueError:
         return None
 
 
@@ -610,7 +610,7 @@ class Match:
     def _innings_field(self, innings: int, field: str) -> Any:
         try:
             return self.innings[innings - 1][field]
-        except (IndexError, KeyError):
+        except IndexError, KeyError:
             return None
 
     def batsmen(self, innings: int) -> list[dict[str, Any]] | None:
@@ -854,7 +854,7 @@ def _results_page(day: _date) -> list[tuple[MatchRef, _date, _date]]:
         matches = next_data["props"]["appPageProps"]["data"]["data"]["content"][
             "matches"
         ]
-    except (KeyError, TypeError):
+    except KeyError, TypeError:
         return []
     results = []
     for m in matches:
@@ -862,7 +862,7 @@ def _results_page(day: _date) -> list[tuple[MatchRef, _date, _date]]:
             ref = MatchRef(series_id=m["series"]["objectId"], match_id=m["objectId"])
             start = _date.fromisoformat(m["startDate"][:10])
             end = _date.fromisoformat((m.get("endDate") or m["startDate"])[:10])
-        except (KeyError, TypeError, ValueError):
+        except KeyError, TypeError, ValueError:
             continue
         results.append((ref, start, end))
     return results
